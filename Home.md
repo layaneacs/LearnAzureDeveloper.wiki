@@ -1,1 +1,1 @@
-Welcome to the LearnAzureDeveloper wiki!
+LearnAzureDeveloper Wiki! 
