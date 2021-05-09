@@ -1,1 +1,1 @@
-LearnAzureDeveloper Wiki1! 
+LearnAzureDeveloper Wiki2! 
